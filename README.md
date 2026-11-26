@@ -1,6 +1,6 @@
 # Subnet Calculator
 
-This is a simple subnet calculator app that runs on Python and Flask. The goal of this project is to containerize an app and deploy it behind an Nginx reverse proxy. As a system administrator who works closely with developers, it is my goal to begin understanding containerization and container orchestration.
+This is a simple subnet calculator app that runs on Python and Flask. The goal of this project is to containerize an app and deploy it behind an Nginx reverse proxy, and deploy it using a CI/CD pipeline to a self-hosted runner machine.
 
 The application image is pulled from Docker Hub along with Nginx. Docker Compose mounts the Nginx configuration and configures it as a reverse proxy in front of the application container.
 

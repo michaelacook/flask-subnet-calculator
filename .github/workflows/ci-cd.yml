@@ -47,7 +47,7 @@ jobs:
 
       - name: Sync Compose and Nginx configs to deploy directory
         run: |
-          mkdir -p ${{ env.DEPLOY_DIR }}
+          test -w "${{ env.DEPLOY_DIR }}" || { echo "::error::${{ env.DEPLOY_DIR }} is missing or not writable by $(whoami)"; exit 1; }
           cp docker-compose.yml nginx.conf ${{ env.DEPLOY_DIR }}/
 
       - name: Pull latest image and restart containers
